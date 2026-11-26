@@ -10,7 +10,7 @@ With a background spanning both graphic design and frontend development, I bring
 
 ## 🚀 About Me
 
-* 💻 Frontend Developer at **Pepperflow**
+* 💻 Frontend Developer
 * 🎨 Designer and Founder of **Espant Design**
 * 🌱 Passionate about web standards, accessibility, performance and digital sovereignty 🇪🇺
 * 🛠 Building with modern JavaScript frameworks and design systems
