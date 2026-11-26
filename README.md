@@ -1,6 +1,6 @@
 # Hi there 👋
 
-### Frontend Developer @ Pepperflow • Designer • Founder of Espant Design
+### Frontend Developer • Designer • Founder of Espant Design
 
 I design and develop digital experiences where aesthetics, usability and technology come together seamlessly.
 
